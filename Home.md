@@ -13,7 +13,7 @@ The game was implemented by students of Control and Automation in the University
 ### __Processor Registers__
 There are some constant registers because they are used frequently in the code:
 
-| Registradores | Uso                                                                   |
+| Registers | Description                                                                   |
 |---------------|-----------------------------------------------------------------------|
 | s0            | ascii value to 'a'                                                    |
 | s1            | ascii value to 'd'                                                    |
