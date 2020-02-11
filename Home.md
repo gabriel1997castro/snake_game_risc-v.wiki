@@ -1,11 +1,13 @@
 # __Snake Game - assembly risc-v__
 Welcome to the snake_game_risc-v wiki!
 
+# __Snake Game - assembly risc-v__
+
 ##  About
 The game was implemented by students of Control and Automation in the University of Brasilia while studying Computers Architecture and Organization. The participants are:
 * Gabriel Castro
-* Lucas
-* Rodrigo
+* Lucas Ferreira
+* Rodrigo Araújo
 * Stephanie Cardoso
 
 ## The game
@@ -13,7 +15,7 @@ The game was implemented by students of Control and Automation in the University
 ### __Processor Registers__
 There are some constant registers because they are used frequently in the code:
 
-| Registers | Description                                                                   |
+| Registradores | Uso                                                                   |
 |---------------|-----------------------------------------------------------------------|
 | s0            | ascii value to 'a'                                                    |
 | s1            | ascii value to 'd'                                                    |
@@ -22,7 +24,9 @@ There are some constant registers because they are used frequently in the code:
 | s4            | Vector with the coordinates of the snake, the first one is the lenght |
 | s5            | Coordinate of the fruit                                               |
 | s6            | Time of Sleep function                                                |
-| s7            | Score                                                                 |
+| s7            | Score and Speed Images                                                |
+| s8            | Score                                                                 |
+| s9            | Speed                                                                 |
 | s11           | The last key pressed                                                  |
 
 
